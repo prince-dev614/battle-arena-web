@@ -1,5 +1,5 @@
 import React from 'react';
-import { Shield, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 
 export default function Footer({ setActivePage }) {
   const go = (id) => {
@@ -11,8 +11,12 @@ export default function Footer({ setActivePage }) {
     <footer className="bg-[#050711] border-t border-white/10 pt-14 pb-10 px-4 sm:px-6 lg:px-8 mt-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
         <div>
-          <div className="flex items-center gap-2.5 mb-3">
-            <Shield className="w-6 h-6 text-[#00B7FF]" />
+          <div className="flex items-center gap-3 mb-3">
+            <img
+              src="/logo.png"
+              alt="BATTLE ARENA Logo"
+              className="w-9 h-9 object-contain shrink-0"
+            />
             <span className="font-display font-extrabold text-2xl tracking-widest text-white">
               BATTLE<span className="text-[#00B7FF]">ARENA</span>
             </span>

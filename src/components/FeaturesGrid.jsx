@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   Trophy,
-  Flame,
+  Target,
   PlayCircle,
   Gift,
   ShieldAlert,
@@ -23,11 +23,11 @@ export default function FeaturesGrid() {
       color: 'text-[#00B7FF]',
     },
     {
-      icon: Flame,
-      title: 'Daily Streak',
-      short: 'Click to read about the 7-day check-in streak.',
+      icon: Target,
+      title: 'Mission',
+      short: 'Click to read how in-app missions work.',
       explanation:
-        'Active players aged 18+ can build a 7-day check-in loyalty streak inside the app. Maintaining consecutive daily check-ins awards bonus promotional loyalty points toward your leaderboard standing.',
+        'Complete verified in-app missions inside the Battle Arena Android app to earn promotional loyalty points toward your leaderboard standing. Mission availability and progress tracking are managed exclusively inside the official app.',
       color: 'text-[#A855F7]',
     },
     {

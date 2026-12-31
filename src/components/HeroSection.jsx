@@ -3,9 +3,15 @@ import { Download, Play, Sparkles } from 'lucide-react';
 
 export default function HeroSection({ onExplore, onDownload }) {
   return (
-    <section className="relative pt-14 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
+    <section className="relative pt-12 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[300px] bg-gradient-to-tr from-[#00B7FF]/20 via-[#7C3AED]/20 to-[#A855F7]/20 blur-3xl pointer-events-none rounded-full" />
       <div className="text-center relative z-10 max-w-4xl mx-auto">
+        <img
+          src="/logo.png"
+          alt="BATTLE ARENA Official Logo"
+          className="mx-auto mb-6 w-28 h-28 sm:w-36 sm:h-36 object-contain drop-shadow-[0_0_24px_rgba(0,183,255,0.4)]"
+        />
+
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-glass border border-[#00B7FF]/30 text-[#00B7FF] text-xs font-bold tracking-widest uppercase mb-7 shadow-neon-blue">
           <Sparkles className="w-4 h-4" /> Official Esports Platform &bull; 18+ Only
         </div>

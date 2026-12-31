@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Shield, Menu, X, Download } from 'lucide-react';
+import { Menu, X, Download } from 'lucide-react';
 
 export default function Navbar({ activePage, setActivePage }) {
   const [open, setOpen] = useState(false);
@@ -23,11 +23,11 @@ export default function Navbar({ activePage, setActivePage }) {
     <header className="sticky top-0 z-50 bg-[#050711]/90 backdrop-blur-md border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <button onClick={() => go('home')} className="flex items-center gap-3 text-left">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#00B7FF] to-[#7C3AED] p-[1.5px] shadow-neon-blue">
-            <div className="w-full h-full bg-[#090F22] rounded-[10px] flex items-center justify-center">
-              <Shield className="w-5 h-5 text-[#00B7FF]" />
-            </div>
-          </div>
+          <img
+            src="/logo.png"
+            alt="BATTLE ARENA Logo"
+            className="w-11 h-11 object-contain shrink-0 drop-shadow-[0_0_10px_rgba(0,183,255,0.4)]"
+          />
           <div>
             <span className="font-display font-extrabold text-2xl tracking-widest text-white block leading-none">
               BATTLE<span className="text-[#00B7FF]">ARENA</span>
